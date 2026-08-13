@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UA. — Premium Shoes Online in Pakistan</title>
+  <meta name="description" content="Shop the latest men's, kids' and sports shoes online across Pakistan. Fast delivery, cash on delivery available.">
+  <link rel="stylesheet" href="style.css">
+  <script>(function(){try{if(localStorage.getItem('uzairTheme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+</head>
+<body>
+
+ 
+
+  <header class="navbar">
+    <div class="wrap">
+      <a href="index.html" class="brand">UA<span class="dot">.</span></a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+
+      <div class="nav-icons">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="contact.html" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="favorites.html" class="icon-btn" aria-label="Favorites">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="cart-count fav-count">0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow">New Collection · 2026</span>
+        <h1 class="hero-title">
+          STEP UP YOUR STYLE<br>
+          <span class="accent">WITH</span> <span class="outline">UA</span>
+        </h1>
+        <p class="hero-sub">
+          Pakistan's fastest-growing shoe brand. Bold sneakers, everyday comfort,
+          and street-ready style — for men and kids. Delivered to your
+          doorstep, nationwide.
+        </p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary">Shop Now</a>
+          <a href="products.html" class="btn btn-outline on-dark">View All Products</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>50K+</strong><span>Happy Customers</span></div>
+          <div><strong>120+</strong><span>Shoe Styles</span></div>
+          <div><strong>24 Hr</strong><span>Rawalpindi Delivery</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=900&q=80" alt="New shoe collection sneaker">
+        <div class="hero-badge">Up to<br>30% OFF<small>New collection launch</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCROLLING MARQUEE ===== -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <span>FREE DELIVERY OVER RS. 5,000</span>
+      <span>CASH ON DELIVERY</span>
+      <span>7-DAY EASY EXCHANGE</span>
+      <span>100% ORIGINAL SHOES</span>
+      <span>FREE DELIVERY OVER RS. 5,000</span>
+      <span>CASH ON DELIVERY</span>
+      <span>7-DAY EASY EXCHANGE</span>
+      <span>100% ORIGINAL SHOES</span>
+    </div>
+  </div>
+
+  <!-- ===== WEATHER SHOE ADVISOR (Open-Meteo API) ===== -->
+  <section class="section weather-section">
+    <div class="wrap">
+      <div id="weatherAdvisor" class="weather-loading">Checking today's weather for a shoe pick…</div>
+    </div>
+  </section>
+
+  <!-- ===== SHOP BY CATEGORY ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Browse</span>
+          <h2 class="section-title">Shop by Category</h2>
+        </div>
+        <p>From daily-wear sneakers to serious sports gear — find the right pair for every step.</p>
+      </div>
+
+      <div class="cat-grid">
+        <a href="shop.html#men" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80" alt="Men shoes">
+          <div class="cat-label">Men <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+        </a>
+        <a href="shop.html#kids" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1605523741177-cd660595c2cf?w=500&q=80" alt="Kids shoes">
+          <div class="cat-label">Kids <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+        </a>
+        <a href="shop.html#sports" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1562183241-b937e95585b6?w=500&q=80" alt="Sports shoes">
+          <div class="cat-label">Sports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="tread-rule"></div>
+
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Trending Now</span>
+          <h2 class="section-title">Best Sellers</h2>
+        </div>
+        <a href="products.html" class="btn btn-dark">See All Products</a>
+      </div>
+
+      <!-- Filled by script.js -> renderProductGrid('featuredGrid', ...) -->
+      <div class="product-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <section class="section on-dark">
+    <div class="wrap">
+      <div class="trust-strip">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <h4>Nationwide Delivery</h4>
+          <p>We ship to all major cities across Pakistan, including Rawalpindi, Islamabad, and Lahore.</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <h4>Cash on Delivery</h4>
+          <p>Pay when your order arrives — no online payment required, anywhere in Pakistan.</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <h4>Easy 7-Day Exchange</h4>
+          <p>Wrong size? Swap it within 7 days of delivery, hassle-free.</p>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h4>100% Original</h4>
+          <p>Every pair is sourced and quality-checked for authentic materials and stitching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter">
+    <div class="wrap">
+      <h3>Get 10% off your first order</h3>
+      <form class="newsletter-form" onsubmit="alert('Thanks for subscribing!'); return false;">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-dark">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">UA<span class="dot">.</span></a>
+        <p>Pakistan's home-grown shoe store — modern styles, honest prices, delivered nationwide.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2c.3 2.4 1.7 4 4.5 4.2v3c-1.6.1-3-.4-4.5-1.3v6.6a6.4 6.4 0 1 1-6.4-6.4c.3 0 .7 0 1 .1v3.1a3.3 3.3 0 1 0 2.3 3.2V2z"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.8-.8-3.2-1.3-5.2-4.5-5.4-4.7-.2-.2-1.3-1.7-1.3-3.2s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .5 0 .7.6.3.7.9 2.2 1 2.4.1.2.1.4 0 .6-.5 1-1 1-.7 1.5.9 1.7 1.9 2.4 3.4 3.1.3.1.4.1.6-.1.2-.3.7-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.9 2.1 1 .3.2.5.2.6.4.1.2.1.9-.1 1.6z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="shop.html#men">Men Shoes</a></li>
+          <li><a href="shop.html#kids">Kids Shoes</a></li>
+          <li><a href="shop.html#sports">Sports Shoes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="favorites.html">My Favorites</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li>Kahuta, Rawalpindi,  Pakistan</li>
+          <li>+92 328 5060146</li>
+          <li>info@uzairshoes.pk</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span>© UA Shoes 2026 . All rights reserved.</span>
+      <span>Made with Uzair</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="currency.js"></script>
+  <script src="weather.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProductGrid('featuredGrid', PRODUCTS.slice(0, 8));
+    });
+  </script>
+</body>
+</html>
